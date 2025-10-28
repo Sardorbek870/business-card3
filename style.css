@@ -1,0 +1,20 @@
+.avatar {
+  width: 150px;
+}
+.card {
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  border-bottom: 6px solid plum;
+  background-color: aqua;
+  color: #222222;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.blue-border {
+  border: 1px dotted blue;
+}
